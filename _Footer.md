@@ -1,0 +1,1 @@
+[MooreRobots](http://moorerobots.com/) -- 翻訳文 --
